@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Table-Based Layout</title>
+</head>
+<body>
+
+<table border="1" width="100%" cellspacing="0" cellpadding="10">
+
+    <!-- HEADER -->
+    <thead>
+        <tr>
+            <th colspan="2">
+                <h1>My Table-Based Web Page</h1>
+            </th>
+        </tr>
+    </thead>
+
+    <!-- BODY CONTENT -->
+    <tbody>
+        <tr>
+            <!-- SIDEBAR NAVIGATION -->
+            <td rowspan="2" width="20%">
+                <nav>
+                    <h3>Navigation</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Articles</a></li>
+                        <li><a href="#">Gallery</a></li>
+                        <li><a href="#">About</a></li>
+                    </ul>
+                </nav>
+            </td>
+
+            <!-- MAIN CONTENT AREA -->
+            <td>
+                <h2>Main Content Area</h2>
+
+                <p>Welcome to the main content section. Below is an image inside a &lt;figure&gt; element:</p>
+
+                <figure>
+                    <img src="https://via.placeholder.com/300" alt="Placeholder image">
+                    <figcaption>An example placeholder image displayed using the figure element.</figcaption>
+                </figure>
+
+                <details>
+                    <summary>Click to reveal more information</summary>
+                    <p>This hidden text appears using the &lt;details&gt; and &lt;summary&gt; elements. These HTML tags provide simple interactivity without using JavaScript.</p>
+                </details>
+            </td>
+        </tr>
+
+        <!-- ADDITIONAL CONTENT ROW -->
+        <tr>
+            <td>
+                <h3>Additional Section</h3>
+                <p>This is another row of content within the main content column.</p>
+            </td>
+        </tr>
+    </tbody>
+
+    <!-- FOOTER -->
+    <tfoot>
+        <tr>
+            <td colspan="2">
+                <footer>
+                    <p>&copy; 2025 My Table Layout. All rights reserved.</p>
+                </footer>
+            </td>
+        </tr>
+    </tfoot>
+
+</table>
+
+</body>
+</html>
